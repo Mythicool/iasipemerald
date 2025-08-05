@@ -245,23 +245,29 @@ Route119_WeatherInstitute_2F_Text_Grunt5PostBattle:
 	.string "Ihihihihi…$"
 
 Route119_WeatherInstitute_2F_Text_ShellyIntro:
-	.string "Ahahahaha!\p"
+	.string "THE WAITRESS: Oh, great!\p"
 	.string "You're going to meddle in TEAM AQUA's\n"
 	.string "affairs?\p"
 	.string "You're either absolutely fearless,\n"
 	.string "simply ignorant, or both!\p"
-	.string "You're so cute, you're disgusting!\n"
+	.string "You're so annoying, just like when\n"
+	.string "people ignore me at the coffee shop!\p"
 	.string "I'll put you down, kiddy!$"
 
 Route119_WeatherInstitute_2F_Text_ShellyDefeat:
-	.string "Ahahahaha!\n"
-	.string "You're disgustingly strong!$"
+	.string "THE WAITRESS: Ugh!\n"
+	.string "You're disgustingly strong!\p"
+	.string "This is just like when MAC doesn't\n"
+	.string "notice all my hard work!$"
 
 Route119_WeatherInstitute_2F_Text_ShellyPostBattle:
-	.string "It's bad enough to have TEAM MAGMA\n"
-	.string "blunder about, but now there's you!\p"
+	.string "THE WAITRESS: It's bad enough to have\n"
+	.string "TEAM MAGMA blunder about, but now\l"
+	.string "there's you!\p"
 	.string "What makes you want to sniff around\n"
-	.string "in our business, anyway?$"
+	.string "in our business, anyway?\p"
+	.string "This is worse than when customers\n"
+	.string "complain about my coffee!$"
 
 Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy:
 	.string "We have a situation here!\p"

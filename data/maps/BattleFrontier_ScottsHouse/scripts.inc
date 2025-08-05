@@ -264,24 +264,28 @@ BattleFrontier_ScottsHouse_Text_WhyIGoSeekingTrainers:
 	.string "battling, and invite them here.$"
 
 BattleFrontier_ScottsHouse_Text_HaveYouMetFrontierBrain:
-	.string "SCOTT: Have you met any of\n"
+	.string "RYAN: Have you met any of\n"
 	.string "the FRONTIER BRAINS?\p"
 	.string "Better yet, have you obtained any\n"
 	.string "symbols from them?\p"
-	.string "I handpicked the FRONTIER BRAINS\n"
-	.string "as the toughest TRAINERS anywhere.\p"
+	.string "The McPoyle family handpicked the\n"
+	.string "FRONTIER BRAINS as the toughest\l"
+	.string "TRAINERS anywhere.\p"
 	.string "But I'm sure that seeing how tough\n"
-	.string "you are will startle even them!$"
+	.string "you are will startle even them!\p"
+	.string "The pure bloodline recognizes\n"
+	.string "strength!$"
 
 BattleFrontier_ScottsHouse_Text_MayFindWildMonsInFrontier:
-	.string "SCOTT: You don't just train for battle,\n"
+	.string "RYAN: You don't just train for battle,\n"
 	.string "right?\p"
 	.string "I think I remember you working on\n"
 	.string "a POKéDEX as well.\p"
 	.string "Well, guess what?\p"
 	.string "You may run into wild POKéMON in\n"
-	.string "the BATTLE FRONTIER somewhere…\l"
-	.string "Fufufu!$"
+	.string "the BATTLE FRONTIER somewhere…\p"
+	.string "The McPoyle family knows all the\n"
+	.string "secrets! Hehehe!$"
 
 BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols:
 	.string "SCOTT: Are you enjoying things in\n"

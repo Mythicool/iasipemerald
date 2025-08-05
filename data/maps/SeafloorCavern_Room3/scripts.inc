@@ -12,7 +12,7 @@ SeafloorCavern_Room3_EventScript_Grunt5::
 	end
 
 SeafloorCavern_Room3_Text_ShellyIntro:
-	.string "Ahahahaha!\p"
+	.string "THE WAITRESS: Oh, you again!\p"
 	.string "How did you manage to get here without\n"
 	.string "a submarine?\l"
 	.string "What an impressive child!\p"
@@ -20,21 +20,25 @@ SeafloorCavern_Room3_Text_ShellyIntro:
 	.string "meddling about here.\p"
 	.string "And, I do want payback for what\n"
 	.string "happened at the WEATHER INSTITUTE…\p"
+	.string "This is just like when people don't\n"
+	.string "tip me at the coffee shop!\p"
 	.string "I'm going to give you a little taste\n"
 	.string "of pain! Resign yourself to it!$"
 
 SeafloorCavern_Room3_Text_ShellyDefeat:
-	.string "Ahahahaha!\p"
-	.string "Ouch!$"
+	.string "THE WAITRESS: Ugh!\p"
+	.string "Ouch! This is worse than when\n"
+	.string "the espresso machine broke!$"
 
 SeafloorCavern_Room3_Text_ShellyPostBattle:
-	.string "Ahahahaha!\n"
+	.string "THE WAITRESS: Fine!\n"
 	.string "You're so darn strong.\p"
 	.string "It's terribly disappointing that you're\n"
 	.string "not a TEAM AQUA member.\p"
 	.string "You could have enjoyed the fabulous\n"
-	.string "world our BOSS has promised as\l"
-	.string "one of us…$"
+	.string "world MAC has promised as one of us…\p"
+	.string "Just like how I thought MAC would\n"
+	.string "notice me if I joined his team!$"
 
 SeafloorCavern_Room3_Text_Grunt5Intro:
 	.string "For our dream to become real, we need\n"

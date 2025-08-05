@@ -755,56 +755,73 @@ Route110_Text_AquaActionsBringSmiles:
 	.string "smiles to people's faces!$"
 
 Route110_Text_MayLetsBattle:
-	.string "MAY: Hi, {PLAYER}{KUN}, long time no see!\p"
+	.string "DEE: Hi, {PLAYER}{KUN}, long time no see!\p"
 	.string "While I was searching for other\n"
 	.string "POKéMON, my POKéMON grew stronger.\p"
+	.string "Obviously, because I'm a natural!\n"
+	.string "Unlike the gang, who never\l"
+	.string "appreciate my talents.\p"
 	.string "So…\n"
 	.string "How about a little battle?$"
 
 Route110_Text_MayDefeated:
 	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+	.string "You're better than I expected!\p"
+	.string "But I'm still the star here!\n"
+	.string "This is just like when I didn't\l"
+	.string "get that commercial!$"
 
 Route110_Text_MayTakeThis:
-	.string "MAY: {PLAYER}{KUN}, you've been busy\n"
+	.string "DEE: {PLAYER}{KUN}, you've been busy\n"
 	.string "training, too, haven't you?\p"
-	.string "I think you deserve a reward!\n"
-	.string "This is from me!$"
+	.string "Fine, I think you deserve a reward!\n"
+	.string "This is from me! Consider yourself\l"
+	.string "lucky to get a gift from a star!$"
 
 Route110_Text_MayExplainItemfinder:
-	.string "MAY: That's an ITEMFINDER.\p"
+	.string "DEE: That's an ITEMFINDER.\p"
 	.string "Try it out. If there is an item that's\n"
 	.string "not visible, it emits a sound.\p"
 	.string "Okay, {PLAYER}{KUN}, let's meet again!\p"
 	.string "I know it's a little silly coming from\n"
 	.string "me, but I think you should train a lot\l"
-	.string "harder for the next time.$"
+	.string "harder for the next time.\p"
+	.string "Maybe then you'll be worthy of\n"
+	.string "sharing the stage with a five-star\l"
+	.string "trainer like me!$"
 
 Route110_Text_BrendanLetsBattle:
-	.string "BRENDAN: Hey, {PLAYER}.\n"
+	.string "CHARLIE: Hey, {PLAYER}.\n"
 	.string "So this is where you were.\l"
 	.string "How's it going?\p"
 	.string "Have you been raising your POKéMON?\n"
-	.string "I'll check for you.$"
+	.string "I'll check for you.\p"
+	.string "I've got a theory that POKéMON\n"
+	.string "training is just like Charlie work!$"
 
 Route110_Text_BrendanDefeated:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+	.string "Whoa…\n"
+	.string "You're pretty good!\p"
+	.string "That was wild! Like when I figured\n"
+	.string "out the Pepe Silvia conspiracy!$"
 
 Route110_Text_BrendanTakeThis:
-	.string "BRENDAN: {PLAYER}, you've trained\n"
+	.string "CHARLIE: {PLAYER}, you've trained\n"
 	.string "without me noticing…\p"
 	.string "Good enough!\n"
-	.string "Here, take this.$"
+	.string "Here, take this. I found it while\l"
+	.string "doing some Charlie work!$"
 
 Route110_Text_BrendanExplainItemfinder:
-	.string "BRENDAN: That's an ITEMFINDER.\p"
+	.string "CHARLIE: That's an ITEMFINDER.\p"
 	.string "Use it to root around for items that\n"
 	.string "aren't visible.\p"
 	.string "If it senses something, it emits\n"
 	.string "a sound.\p"
+	.string "I've got a theory that it works\n"
+	.string "by detecting underground vibrations!\p"
 	.string "Anyway, I'm off to look for new\n"
-	.string "POKéMON.$"
+	.string "POKéMON. Maybe I'll find some cats!$"
 
 Route110_Text_RideBikeAtFullSpeed:
 	.string "Wouldn't it be great to ride a BIKE\n"

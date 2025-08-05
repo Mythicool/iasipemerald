@@ -163,25 +163,32 @@ MagmaHideout_4F_Text_Grunt13PostBattle:
 	.string "C-come on, one more match…$"
 
 MagmaHideout_4F_Text_TabithaIntro:
-	.string "Hehehe!\n"
-	.string "You made it this far, so I'll tell you!\p"
+	.string "ARTEMIS: Oh, you made it this far!\n"
+	.string "How exciting! I'll tell you!\p"
 	.string "That's right!\n"
 	.string "Up ahead, GROUDON is sleeping!\p"
-	.string "MAXIE went to GROUDON just seconds\n"
+	.string "DENNIS went to GROUDON just seconds\n"
 	.string "ago!\p"
 	.string "It's going to awaken real soon!\n"
-	.string "Hehe! Hehehe!$"
+	.string "This is better than my underground\l"
+	.string "performance art series!$"
 
 MagmaHideout_4F_Text_TabithaDefeat:
-	.string "Taken down again…\n"
-	.string "Hehe…$"
+	.string "ARTEMIS: Taken down again…\n"
+	.string "This is like my piece about defeat!\p"
+	.string "You know, I once did a whole show\n"
+	.string "about losing gracefully!$"
 
 MagmaHideout_4F_Text_TabithaPostBattle:
-	.string "…And while you wasted time with me,\n"
-	.string "MAXIE should have awakened GROUDON…$"
+	.string "ARTEMIS: …And while you wasted time\n"
+	.string "with me, DENNIS should have awakened\l"
+	.string "GROUDON…\p"
+	.string "This whole thing is like performance\n"
+	.string "art! I should document this for my\l"
+	.string "next gallery show!$"
 
 MagmaHideout_4F_Text_MaxieAwakenGroudon:
-	.string "MAXIE: GROUDON…\p"
+	.string "DENNIS: GROUDON…\p"
 	.string "Nothing could awaken you from your\n"
 	.string "sleep bathed in magma…\p"
 	.string "This BLUE ORB is what you sought.\n"
@@ -189,28 +196,34 @@ MagmaHideout_4F_Text_MaxieAwakenGroudon:
 	.string "I have brought you the BLUE ORB.\n"
 	.string "Let its shine awaken you!\p"
 	.string "And show me…\n"
-	.string "Show me the full extent of your power!$"
+	.string "Show me the full extent of your power!\p"
+	.string "Together, we shall be GOLDEN GODS!$"
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
-	.string "MAXIE: GROUDON!\n"
+	.string "DENNIS: GROUDON!\n"
 	.string "What's wrong?\p"
 	.string "Wasn't the BLUE ORB the key?\p"
+	.string "This doesn't make sense! My system\n"
+	.string "is perfect! I am a FIVE-STAR MAN!\p"
 	.string "GROUDON!\n"
 	.string "Where have you gone…$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "MAXIE: Oh, so it was you?\p"
+	.string "DENNIS: Oh, so it was you?\p"
 	.string "I've seen you poking around uninvited\n"
 	.string "here and there…\p"
 	.string "I get it now!\n"
-	.string "You must have pulled a cheap stunt!$"
+	.string "You must have pulled a cheap stunt!\p"
+	.string "You dare interfere with a GOLDEN GOD?!$"
 
 MagmaHideout_4F_Text_MaxieDefeat:
 	.string "What makes you so adept at handling\n"
-	.string "POKéMON?$"
+	.string "POKéMON?\p"
+	.string "This is impossible! I am untouchable!\n"
+	.string "I am a FIVE-STAR MAN!$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "MAXIE: There has to be some reason\n"
+	.string "DENNIS: There has to be some reason\n"
 	.string "why GROUDON fled…\p"
 	.string "That's what you're trying to say,\n"
 	.string "aren't you?\p"
@@ -218,6 +231,8 @@ MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
 	.string "… … … … … …\p"
 	.string "Humph…\n"
 	.string "You think I didn't know that?\p"
+	.string "My system is flawless! I am a\n"
+	.string "GOLDEN GOD with a perfect plan!\p"
 	.string "With GROUDON gone, there is no longer\n"
 	.string "any need for this blasted volcano.\p"
 	.string "I am going after GROUDON, so this\n"

@@ -287,8 +287,10 @@ Route103_EventScript_Isabelle::
 	end
 
 Route103_Text_MayRoute103Pokemon:
-	.string "MAY: Let's see… The POKéMON found\n"
-	.string "on ROUTE 103 include…$"
+	.string "DEE: Let's see… The POKéMON found\n"
+	.string "on ROUTE 103 include…\p"
+	.string "Obviously I know all of them because\n"
+	.string "I'm clearly the superior trainer here.$"
 
 Route103_Text_MayLetsBattle:
 	.string "Oh, hi, {PLAYER}{KUN}!\p"
@@ -296,46 +298,62 @@ Route103_Text_MayLetsBattle:
 	.string "a POKéMON as a gift.\p"
 	.string "Since we're here, let's have a quick\n"
 	.string "battle!\p"
-	.string "I'll give you a taste of what being\n"
-	.string "a TRAINER is like.$"
+	.string "I'll show you what a FIVE-STAR\n"
+	.string "trainer looks like! Unlike those\l"
+	.string "idiots back in Philly, you'll\l"
+	.string "appreciate my talent!$"
 
 Route103_Text_MayDefeated:
-	.string "Wow! That's great!\n"
-	.string "{PLAYER}{KUN}, you're pretty good!$"
+	.string "What?! That's impossible!\n"
+	.string "I'm supposed to be the star here!\p"
+	.string "This is just like when the gang\n"
+	.string "doesn't appreciate my acting!$"
 
 Route103_Text_MayTimeToHeadBack:
-	.string "MAY: I think I know why my dad has\n"
-	.string "an eye out for you now.\p"
+	.string "DEE: Fine, I think I know why my dad\n"
+	.string "has an eye out for you now.\p"
 	.string "I mean, you just got that POKéMON,\n"
 	.string "but it already likes you.\p"
 	.string "You might be able to befriend any\n"
 	.string "kind of POKéMON easily.\p"
+	.string "But don't think this makes you\n"
+	.string "better than me! I'm still the\l"
+	.string "star of this show!\p"
 	.string "Well, it's time to head back to\n"
 	.string "the LAB.$"
 
 Route103_Text_BrendanRoute103Pokemon:
-	.string "BRENDAN: Okay, so it's this one and\n"
-	.string "that one that live on ROUTE 103…$"
+	.string "CHARLIE: Okay, so it's this one and\n"
+	.string "that one that live on ROUTE 103…\p"
+	.string "I've got a theory about these POKéMON.\n"
+	.string "They're probably all connected somehow!$"
 
 Route103_Text_BrendanLetsBattle:
 	.string "Hey, it's {PLAYER}!\p"
 	.string "…Oh, yeah, Dad gave you a POKéMON.\p"
 	.string "Since we're here, how about a little\n"
 	.string "battle?\p"
-	.string "I'll teach you what being a TRAINER's\n"
-	.string "about!$"
+	.string "This is just like Charlie work, but\n"
+	.string "with POKéMON! I'll show you some\l"
+	.string "moves I've been practicing in\l"
+	.string "the basement!$"
 
 Route103_Text_BrendanDefeated:
-	.string "Huh, {PLAYER}, you're not too shabby.$"
+	.string "Whoa! {PLAYER}, you're not too shabby!\p"
+	.string "That was wild! Like when I discovered\n"
+	.string "that conspiracy about the mail!$"
 
 Route103_Text_BrendanTimeToHeadBack:
-	.string "BRENDAN: I think I get it.\n"
+	.string "CHARLIE: I think I get it.\n"
 	.string "I think I know why my dad has his eye\l"
 	.string "out for you now.\p"
 	.string "Look, your POKéMON already likes you,\n"
 	.string "even though you just got it.\p"
 	.string "{PLAYER}, I get the feeling that you\n"
 	.string "could befriend any POKéMON with ease.\p"
+	.string "It's like you've got some kind of\n"
+	.string "special connection! Maybe it's\l"
+	.string "related to my cat theory!\p"
 	.string "We should head back to the LAB.$"
 
 Route103_Text_ShouldHaveBroughtPotion:

@@ -432,11 +432,13 @@ MossdeepCity_SpaceCenter_2F_Text_Grunt5PostBattle:
 	.string "at all?$"
 
 MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou:
-	.string "Hehehe!\p"
+	.string "ARTEMIS: Oh, hello!\p"
 	.string "We come all the way here to get some\n"
 	.string "fuel, and we're interfered with again!\p"
 	.string "If you're going to mess with us too,\n"
-	.string "we'll take care of you at the same time!$"
+	.string "we'll take care of you at the same time!\p"
+	.string "This whole space thing is so artistic!\n"
+	.string "Like my zero-gravity performance piece!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieDontInterfere:
 	.string "MAXIE: Clear out of the way!\n"
@@ -473,7 +475,9 @@ MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand:
 	.string "I just want to expand the land mass…$"
 
 MossdeepCity_SpaceCenter_Text_TabithaDefeat:
-	.string "I'm with our leader…$"
+	.string "ARTEMIS: I'm with DENNIS…\p"
+	.string "This defeat is like my interpretive\n"
+	.string "dance about cosmic failure!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided:
 	.string "MAXIE: We failed to make the volcano\n"

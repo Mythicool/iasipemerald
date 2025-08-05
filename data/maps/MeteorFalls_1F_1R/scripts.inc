@@ -259,19 +259,20 @@ MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua:
 	.string "AQUA dingbats!$"
 
 MeteorFalls_1F_1R_Text_ArchieSeenYouBefore:
-	.string "ARCHIE: Didn't I see you before?\n"
+	.string "MAC: Didn't I see you before?\n"
 	.string "At SLATEPORT's MUSEUM?\p"
 	.string "Ah, so your name is {PLAYER}.\p"
 	.string "At the time, I thought you were one\n"
-	.string "of TEAM MAGMA's goons.\p"
+	.string "of TEAM MAGMA's scrawny goons.\p"
 	.string "Humph…\n"
 	.string "You're one odd kid.\p"
 	.string "TEAM MAGMA is a dangerous group of\n"
-	.string "total fanatics.\p"
+	.string "total jabronis with no mass.\p"
 	.string "They engage in destruction, claiming\n"
 	.string "to expand the land mass.\p"
-	.string "They are the rivals to us,\n"
-	.string "the sea-loving TEAM AQUA!$"
+	.string "But they don't understand true mass!\n"
+	.string "They are the rivals to us,\l"
+	.string "the ocean-body-loving TEAM AQUA!$"
 
 MeteorFalls_1F_1R_Text_BossWeShouldChaseMagma:
 	.string "BOSS, we should give chase to\n"

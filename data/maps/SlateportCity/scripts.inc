@@ -1311,35 +1311,41 @@ SlateportCity_Text_ComeBackToTradeBerryPowder:
 	.string "Did you know?$"
 
 SlateportCity_Text_YouDroveTeamAquaAway:
-	.string "SCOTT: Huh?\n"
+	.string "RYAN: Huh?\n"
 	.string "I'm sure I met you somewhere before.\p"
 	.string "Have I introduced myself to you?\n"
-	.string "If not, my name's SCOTT.\p"
+	.string "If not, my name's RYAN McPOYLE.\p"
 	.string "I just saw TEAM AQUA run away from\n"
 	.string "here like they were stung.\p"
+	.string "The McPoyle bloodline recognizes\n"
+	.string "strength when we see it.\p"
 	.string "Let me guess--you drove them away?$"
 
 SlateportCity_Text_MaybeThisTrainer:
-	.string "SCOTT: Hmm…\n"
-	.string "Maybe, just maybe, this TRAINER…$"
+	.string "RYAN: Hmm…\n"
+	.string "Maybe, just maybe, this TRAINER\l"
+	.string "has the pure bloodline we seek…$"
 
 SlateportCity_Text_LetsRegisterEachOther:
-	.string "SCOTT: All right! I think you're going\n"
+	.string "RYAN: All right! I think you're going\n"
 	.string "to become a good friend.\p"
-	.string "So, let's register each other in our\n"
+	.string "The McPoyle family values loyalty.\n"
+	.string "So, let's register each other in our\l"
 	.string "POKéNAVS.\p"
 	.string "… … … … … …$"
 
 SlateportCity_Text_RegisteredScott:
-	.string "Registered this SCOTT person\n"
+	.string "Registered RYAN McPOYLE\n"
 	.string "in the POKéNAV.$"
 
 SlateportCity_Text_KeepEyeOnTrainersBeSeeingYou:
-	.string "SCOTT: What I'd like to do is tag along\n"
-	.string "with you, but I do want to keep an eye\l"
-	.string "on the talents of other people, too.\p"
+	.string "RYAN: What I'd like to do is tag along\n"
+	.string "with you, but the McPoyle family\l"
+	.string "wants to keep an eye on other\l"
+	.string "talents, too.\p"
 	.string "So, I'll be off to roam other towns\n"
 	.string "a bit more.\p"
+	.string "The McPoyle bloodline will be watching!\n"
 	.string "Be seeing you, {PLAYER}{KUN}!$"
 
 SlateportCity_Text_TakingBattleTentChallenge:

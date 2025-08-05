@@ -666,23 +666,29 @@ DewfordTown_Text_GoDeliverIllBeWaiting:
 	.string "the LETTER. I'll be waiting.$"
 
 DewfordTown_Text_BrineyLandedInDewford:
-	.string "MR. BRINEY: Ahoy!\n"
+	.string "BILL: Ahoy!\n"
 	.string "We've hit land in DEWFORD!\p"
+	.string "That was a wild ride! PONDY'S\n"
+	.string "THE COOLEST!\p"
 	.string "You just go on and tell me whenever\n"
 	.string "you want to set sail again!$"
 
 DewfordTown_Text_WhereAreWeBound:
-	.string "MR. BRINEY: Ahoy!\n"
+	.string "BILL: Ahoy!\n"
 	.string "For you, I'll go out to sea anytime!\p"
+	.string "I may be erratic, but I'm the best\n"
+	.string "sailor you'll find!\p"
 	.string "Now, my friend, where are we bound?$"
 
 DewfordTown_Text_PetalburgWereSettingSail:
-	.string "MR. BRINEY: PETALBURG, is it?\p"
+	.string "BILL: PETALBURG, is it?\p"
+	.string "This boat runs on pure adrenaline!\p"
 	.string "Anchors aweigh!\n"
 	.string "PEEKO, we're setting sail, my darling!$"
 
 DewfordTown_Text_SlateportWereSettingSail:
-	.string "MR. BRINEY: SLATEPORT, is it?\p"
+	.string "BILL: SLATEPORT, is it?\p"
+	.string "PONDY'S THE COOLEST!\p"
 	.string "Anchors aweigh!\n"
 	.string "PEEKO, we're setting sail, my darling!$"
 

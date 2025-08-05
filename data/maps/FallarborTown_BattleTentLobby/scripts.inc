@@ -325,22 +325,24 @@ FallarborTown_BattleTentLobby_Text_CameToCampOut:
 	.string "my hand at battling!$"
 
 FallarborTown_BattleTentLobby_Text_ScottLookingForSomeone:
-	.string "SCOTT: Hi, {PLAYER}{KUN}!\n"
+	.string "RYAN: Hi, {PLAYER}{KUN}!\n"
 	.string "So you came out to this BATTLE TENT!\p"
 	.string "The people in these parts tend to be\n"
 	.string "easygoing and laid-back.\p"
-	.string "But, you see, what I'm looking for are\n"
-	.string "people with…\p"
+	.string "But, you see, what the McPoyle family\n"
+	.string "is looking for are people with…\p"
 	.string "How should I say this?\p"
-	.string "Someone bursting with the desire\n"
-	.string "and the drive to win.\p"
+	.string "Someone bursting with the pure\n"
+	.string "bloodline desire to win.\p"
 	.string "If there were a TRAINER like that,\n"
-	.string "I'd immediately…\p"
+	.string "I'd immediately invite them to our\l"
+	.string "special place…\p"
 	.string "Whoops! Never mind!\n"
 	.string "Keep working at it!$"
 
 FallarborTown_BattleTentLobby_Text_ScottMakeChallenge:
-	.string "SCOTT: Instead of wasting your\n"
+	.string "RYAN: Instead of wasting your\n"
 	.string "time with the likes of me, why not\l"
-	.string "make a challenge?$"
+	.string "make a challenge?\p"
+	.string "The McPoyle way demands excellence!$"
 

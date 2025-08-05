@@ -242,40 +242,47 @@ Route128_EventScript_Carlee::
 	end
 
 Route128_Text_ArchieWhatHappened:
-	.string "ARCHIE: What happened…\n"
+	.string "MAC: What happened…\n"
 	.string "What is this wretched scene…\p"
-	.string "Did I…make a horrible mistake?$"
+	.string "Did I…make a horrible mistake?\p"
+	.string "I was just trying to cultivate mass!$"
 
 Route128_Text_ArchieIOnlyWanted:
 	.string "I…\n"
-	.string "I only wanted…$"
+	.string "I only wanted to cultivate oceanic mass…\p"
+	.string "But maybe I was just being a jabroni…$"
 
 Route128_Text_MaxieDoYouUnderstandNow:
-	.string "MAXIE: Do you understand now,\n"
-	.string "ARCHIE?\p"
+	.string "DENNIS: Do you understand now,\n"
+	.string "MAC?\p"
 	.string "Do you finally see how disastrous\n"
 	.string "your dream turned out to be?\p"
 	.string "We have to hurry! We have to do\n"
 	.string "something before the situation goes\l"
-	.string "completely out of control!$"
+	.string "completely out of control!\p"
+	.string "Even a GOLDEN GOD can make mistakes!$"
 
 Route128_Text_MaxieResposibilityFallsToArchieAndMe:
-	.string "MAXIE: {PLAYER}, don't say anything.\p"
+	.string "DENNIS: {PLAYER}, don't say anything.\p"
 	.string "I know that I have no right to be\n"
-	.string "critical of ARCHIE…\p"
+	.string "critical of MAC…\p"
 	.string "But the way things are now, I doubt\n"
 	.string "that we humans will be capable of\l"
 	.string "doing anything about it.\p"
 	.string "But neither can we stand by and\n"
 	.string "just watch helplessly.\p"
 	.string "The responsibility for putting an end\n"
-	.string "to this falls to ARCHIE and me…$"
+	.string "to this falls to MAC and me…\p"
+	.string "Even GOLDEN GODS must take responsibility!$"
 
 Route128_Text_MaxieThisDefiesBelief:
-	.string "MAXIE: This defies belief…\p"
+	.string "DENNIS: This defies belief…\p"
 	.string "Those super-ancient POKéMON…\p"
 	.string "Their power is unbelievable.\n"
-	.string "They've upset the balance of nature…$"
+	.string "They've upset the balance of nature…\p"
+	.string "Even my perfect system couldn't\n"
+	.string "account for this! I am still a\l"
+	.string "FIVE-STAR MAN, but this… this is chaos!$"
 
 Route128_Text_StevenWhatIsHappening:
 	.string "STEVEN: {PLAYER}{KUN}!\n"

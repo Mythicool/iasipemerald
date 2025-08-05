@@ -59,25 +59,30 @@ EverGrandeCity_GlaciasRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_GlaciasRoom_Text_IntroSpeech:
-	.string "Welcome, my name is GLACIA\n"
-	.string "of the ELITE FOUR.\p"
-	.string "I've traveled from afar to HOENN\n"
-	.string "so that I may hone my ice skills.\p"
-	.string "But all I have seen are challenges by\n"
-	.string "weak TRAINERS and their POKéMON.\p"
-	.string "What about you?\p"
-	.string "It would please me to no end if I could\n"
-	.string "go all out against you!$"
+	.string "Meow! Oh, hello there!\n"
+	.string "I'm MAUREEN of the ELITE FOUR.\p"
+	.string "I've completely transformed myself\n"
+	.string "to become more… feline.\p"
+	.string "My ICE-type POKéMON are just like cats -\n"
+	.string "cold, aloof, and absolutely perfect!\p"
+	.string "I've got seventeen cats at home, and\n"
+	.string "they're all named after my POKéMON!\l"
+	.string "Isn't that just purrfect?$"
 
 EverGrandeCity_GlaciasRoom_Text_Defeat:
-	.string "You and your POKéMON…\n"
-	.string "How hot your spirits burn!\p"
-	.string "The all-consuming heat overwhelms.\p"
-	.string "It's no surprise that my icy skills\n"
-	.string "failed to harm you.$"
+	.string "Hiss! No! This is worse than when\n"
+	.string "they wouldn't let me bring my cats\l"
+	.string "to the wedding!\p"
+	.string "My precious ice kitties have failed me!\n"
+	.string "But that's okay, they're still perfect!$"
 
 EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
-	.string "Advance to the next room.\p"
-	.string "And there, confirm the truly fearsome\n"
-	.string "side of the POKéMON LEAGUE.$"
+	.string "Fine, go to the next room.\n"
+	.string "But first, would you like to see\l"
+	.string "pictures of my cats?\p"
+	.string "No? Well, I'm going to show you anyway!\n"
+	.string "This one's Mittens, and this one's\l"
+	.string "Snowball, and this one's…\p"
+	.string "Oh, you're leaving? That's fine.\n"
+	.string "More cat time for me! Meow!$"
 

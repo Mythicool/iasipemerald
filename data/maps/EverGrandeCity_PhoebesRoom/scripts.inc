@@ -59,26 +59,27 @@ EverGrandeCity_PhoebesRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
-	.string "Ahahaha!\p"
-	.string "I'm PHOEBE of the ELITE FOUR.\n"
-	.string "I did my training on MT. PYRE.\p"
-	.string "While I trained, I gained the ability\n"
-	.string "to commune with GHOST-type POKéMON.\p"
-	.string "Yes, the bond I developed with POKéMON\n"
-	.string "is extremely tight.\p"
-	.string "So, come on, just try and see if you can\n"
-	.string "even inflict damage on my POKéMON!$"
+	.string "Oh, hi! Nobody invited me, but\n"
+	.string "I'm GAIL of the ELITE FOUR!\p"
+	.string "I know everyone calls me 'the Snail'\n"
+	.string "behind my back, but that's fine!\p"
+	.string "I've been hanging around this place\n"
+	.string "for weeks! Nobody told me to leave!\p"
+	.string "My GHOST-type POKéMON are just like me -\n"
+	.string "they show up where they're not wanted\l"
+	.string "and refuse to go away!$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat:
-	.string "Oh, darn.\n"
-	.string "I've gone and lost.$"
+	.string "Ugh! This is just like when they\n"
+	.string "wouldn't let me in the bar!\l"
+	.string "So unfair!$"
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
-	.string "There's a definite bond between you\n"
-	.string "and your POKéMON, too.\p"
-	.string "I didn't recognize it, so it's only\n"
-	.string "natural that I lost.\p"
-	.string "Yup, I'd like to see how far your bond\n"
-	.string "will carry you.\p"
-	.string "Go ahead, move on to the next room.$"
+	.string "Fine, whatever! You can go to the\n"
+	.string "next room, I guess.\p"
+	.string "But I'm staying right here! You can't\n"
+	.string "make me leave! I'll just keep hanging\l"
+	.string "around until someone pays attention to me!\p"
+	.string "Maybe I'll follow you to the next room\n"
+	.string "anyway. Nobody can stop me!$"
 

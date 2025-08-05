@@ -222,34 +222,40 @@ SeafloorCavern_Room9_Text_ArchieHoldItRightThere:
 	.string "ARCHIE: Hold it right there.$"
 
 SeafloorCavern_Room9_Text_ArchieSoItWasYou:
-	.string "ARCHIE: Fufufu…\n"
-	.string "So it was you, after all.$"
+	.string "MAC: Fufufu…\n"
+	.string "So it was you, after all.\l"
+	.string "Did you come to see my perfect body?$"
 
 SeafloorCavern_Room9_Text_ArchieBeholdKyogre:
-	.string "ARCHIE: Behold!\p"
+	.string "MAC: Behold!\p"
 	.string "See how beautiful it is, the sleeping\n"
 	.string "form of the ancient POKéMON KYOGRE!\p"
+	.string "Look at that mass! That's what I call\n"
+	.string "cultivating oceanic mass!\p"
 	.string "I have waited so long for this day to\n"
-	.string "come…$"
+	.string "come… Just like waiting for gains!$"
 
 SeafloorCavern_Room9_Text_ArchieYouMustDisappear:
-	.string "ARCHIE: It surprises me, how you've\n"
+	.string "MAC: It surprises me, how you've\n"
 	.string "managed to chase me here.\p"
 	.string "But that's all over now.\p"
-	.string "For the realization of my dream,\n"
+	.string "For the realization of my dream of\n"
+	.string "maximum oceanic mass cultivation,\l"
 	.string "you must disappear now!$"
 
 SeafloorCavern_Room9_Text_ArchieDefeat:
 	.string "What?!\n"
-	.string "I lost to a mere child like you?!$"
+	.string "I lost to a mere child like you?!\p"
+	.string "But I've been cultivating mass for years!$"
 
 SeafloorCavern_Room9_Text_ArchieWithThisRedOrb:
-	.string "ARCHIE: Fufufu…\p"
+	.string "MAC: Fufufu…\p"
 	.string "I commend you. I must recognize that\n"
 	.string "you are truly gifted.\p"
 	.string "But!\n"
 	.string "I have this in my possession!\p"
-	.string "With this RED ORB, I can make KYOGRE…$"
+	.string "With this RED ORB, I can make KYOGRE\n"
+	.string "cultivate maximum oceanic mass!$"
 
 SeafloorCavern_Room9_Text_RedOrbShinesByItself:
 	.string "The RED ORB suddenly began shining\n"

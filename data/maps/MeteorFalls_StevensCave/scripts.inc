@@ -27,7 +27,7 @@ MeteorFalls_StevensCave_EventScript_Defeated::
 	end
 
 MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst:
-	.string "STEVEN: Oh, wow, {PLAYER}{KUN}.\n"
+	.string "COUNTRY MAC: Oh, wow, {PLAYER}{KUN}.\n"
 	.string "I'm amazed you knew where to find me.\p"
 	.string "Do you, uh…maybe think of me as\n"
 	.string "just a rock maniac?\p"
@@ -36,22 +36,28 @@ MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst:
 	.string "the SOOTOPOLIS SPACE CENTER.\p"
 	.string "You should have a very good idea\n"
 	.string "about how good I am.\p"
+	.string "Country Mac doesn't mess around!\p"
 	.string "Okay, {PLAYER}{KUN}, if you're going to mount\n"
 	.string "a serious challenge, expect the worst!$"
 
 MeteorFalls_StevensCave_Text_StevenDefeat:
 	.string "You…\n"
-	.string "I had no idea you'd become so strong…$"
+	.string "I had no idea you'd become so strong…\p"
+	.string "That's some authentic training right\n"
+	.string "there!$"
 
 MeteorFalls_StevensCave_Text_MyPredictionCameTrue:
-	.string "STEVEN: Come to think of it, ever since\n"
-	.string "our paths first crossed in GRANITE\l"
-	.string "CAVE in DEWFORD, I had this feeling.\p"
+	.string "COUNTRY MAC: Come to think of it, ever\n"
+	.string "since our paths first crossed in\l"
+	.string "GRANITE CAVE in DEWFORD, I had this\l"
+	.string "feeling.\p"
 	.string "I thought that you would eventually\n"
 	.string "become the CHAMPION.\p"
-	.string "My predictions usually come true.\p"
+	.string "Country Mac's predictions usually\n"
+	.string "come true.\p"
 	.string "And where will you go from here?\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "Fufufu, even I couldn't tell you that.$"
+	.string "Even I couldn't tell you that.\n"
+	.string "But I know it'll be authentic!$"
 

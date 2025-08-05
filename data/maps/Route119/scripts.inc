@@ -476,26 +476,31 @@ Route119_EventScript_ScottWonAtFortreeGymCall::
 	end
 
 Route119_Text_MayIntro:
-	.string "MAY: {PLAYER}{KUN}!\n"
+	.string "DEE: {PLAYER}{KUN}!\n"
 	.string "Where were you? I was looking for you!\p"
 	.string "How much stronger have you gotten?\n"
 	.string "Let me check for you!\p"
+	.string "I've been perfecting my technique!\n"
+	.string "This is my moment to shine!\p"
 	.string "Ready with your POKéMON?\n"
 	.string "Of course you are! Go!$"
 
 Route119_Text_MayDefeat:
 	.string "Achah!\n"
 	.string "{PLAYER}{KUN}, you're strong!\p"
-	.string "I was worried that you might be\n"
-	.string "struggling with your training.$"
+	.string "But I'm still a five-star trainer!\n"
+	.string "This is just like when I didn't get\l"
+	.string "that lead role in the commercial!$"
 
 Route119_Text_MayPresentForYou:
-	.string "MAY: But I had absolutely nothing to\n"
+	.string "DEE: But I had absolutely nothing to\n"
 	.string "worry about! Keep it up!\p"
-	.string "And, here! I have a present for you.$"
+	.string "And, here! I have a present for you.\n"
+	.string "Consider yourself lucky to get a gift\l"
+	.string "from a star like me!$"
 
 Route119_Text_MayExplainFly:
-	.string "MAY: Use FLY, and your POKéMON will\n"
+	.string "DEE: Use FLY, and your POKéMON will\n"
 	.string "instantly carry you to any town you've\l"
 	.string "already visited.\p"
 	.string "But, to use FLY, you have to get\n"
@@ -505,32 +510,41 @@ Route119_Text_MayExplainFly:
 	.string "LITTLEROOT for a change.\p"
 	.string "I bet your mom's worried about you,\n"
 	.string "{PLAYER}{KUN}.\p"
+	.string "Unlike my family, who never appreciate\n"
+	.string "my acting talent!\p"
 	.string "Well, let's meet again somewhere!$"
 
 Route119_Text_BrendanIntro:
-	.string "BRENDAN: {PLAYER}! So this is where\n"
+	.string "CHARLIE: {PLAYER}! So this is where\n"
 	.string "you've been looking for POKéMON?\p"
 	.string "Let me see how good you got.\n"
 	.string "I'll test you!\p"
+	.string "I've been practicing my moves!\n"
+	.string "This is gonna be like Charlie work!\p"
 	.string "Now!\n"
 	.string "It's a battle, so battle!$"
 
 Route119_Text_BrendanDefeat:
-	.string "Hmm…\n"
-	.string "You've gotten pretty darn decent.$"
+	.string "Whoa…\n"
+	.string "You've gotten pretty darn decent!\p"
+	.string "That was wild! Like when I connected\n"
+	.string "all the dots on my conspiracy board!$"
 
 Route119_Text_BrendanIllGiveYouThis:
-	.string "BRENDAN: I'd say you're good enough\n"
+	.string "CHARLIE: I'd say you're good enough\n"
 	.string "to search for POKéMON anywhere.\p"
 	.string "Here, I'll give you this.\n"
-	.string "Try it out.$"
+	.string "Try it out. I found it while doing\l"
+	.string "some Charlie work!$"
 
 Route119_Text_BrendanExplainFly:
-	.string "BRENDAN: Use FLY, and your POKéMON\n"
+	.string "CHARLIE: Use FLY, and your POKéMON\n"
 	.string "instantly carries you to any town\l"
 	.string "you've already visited.\p"
 	.string "But you need the FORTREE GYM BADGE \n"
 	.string "to do that.\p"
+	.string "I've got a theory that flying POKéMON\n"
+	.string "are connected to the mail conspiracy!\p"
 	.string "Anyway, I have to move along.$"
 
 Route119_Text_ScottWayToGoBeSeeingYou:

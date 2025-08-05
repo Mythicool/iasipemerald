@@ -380,20 +380,22 @@ DewfordTown_Gym_Text_CristianPostBattle:
 	.string "Go after that BADGE!$"
 
 DewfordTown_Gym_Text_BrawlyIntro:
-	.string "I'm BRAWLY!\n"
-	.string "DEWFORD's GYM LEADER!\p"
-	.string "I've been churned in the rough waves\n"
-	.string "of these parts, and I've grown tough\l"
-	.string "in the pitch-black cave!\p"
-	.string "So you wanted to challenge me?\n"
-	.string "Let me see what you're made of!$"
+	.string "I'm CHARLIE!\n"
+	.string "MANAYUNK's GYM LEADER!\p"
+	.string "I've been living in the sewers\n"
+	.string "eating cat food and huffing spray\l"
+	.string "paint to get strong!\p"
+	.string "WILDCARD! You want to fight me?\n"
+	.string "Let's see if you can handle\l"
+	.string "CHARLIE WORK!$"
 
 DewfordTown_Gym_Text_BrawlyDefeat:
-	.string "Whoah, wow! You made a much bigger\n"
-	.string "splash than I expected!\p"
-	.string "You swamped me!\p"
-	.string "Okay, you've got me.\n"
-	.string "Take this GYM BADGE!$"
+	.string "What?! How did you beat me?\n"
+	.string "I had the power of cats on my side!\p"
+	.string "Wait, did I remember to feed the\n"
+	.string "cats today? Oh no, the cats!\p"
+	.string "Here, take this badge thing.\n"
+	.string "I gotta go check on my cats!$"
 
 DewfordTown_Gym_Text_ReceivedKnuckleBadge:
 	.string "{PLAYER} received the KNUCKLE BADGE\n"

@@ -64,47 +64,53 @@ static const u8 sPremierBallDesc[] = _(
 
 // Medicine
 static const u8 sPotionDesc[] = _(
-    "Restores the HP of\n"
-    "a POKéMON by\n"
+    "MAC's FIGHT MILK.\n"
+    "Restores HP by\n"
     "20 points.");
 
 static const u8 sAntidoteDesc[] = _(
-    "Heals a poisoned\n"
-    "POKéMON.");
+    "Heals poisoned\n"
+    "POKéMON. DEE's\n"
+    "bird flu remedy.");
 
 static const u8 sBurnHealDesc[] = _(
+    "DENNIS's aloe cream.\n"
     "Heals POKéMON\n"
-    "of a burn.");
+    "of burns.");
 
 static const u8 sIceHealDesc[] = _(
-    "Defrosts a frozen\n"
-    "POKéMON.");
+    "Ice pack from\n"
+    "bar fights.\n"
+    "Defrosts POKéMON.");
 
 static const u8 sAwakeningDesc[] = _(
-    "Awakens a sleeping\n"
+    "Strong coffee.\n"
+    "Awakens sleeping\n"
     "POKéMON.");
 
 static const u8 sParalyzeHealDesc[] = _(
-    "Heals a paralyzed\n"
+    "CHARLIE's cat food.\n"
+    "Heals paralyzed\n"
     "POKéMON.");
 
 static const u8 sFullRestoreDesc[] = _(
-    "Fully restores the\n"
-    "HP and status of a\n"
-    "POKéMON.");
+    "FRANK's RIOT JUICE.\n"
+    "Fully restores HP\n"
+    "and status.");
 
 static const u8 sMaxPotionDesc[] = _(
-    "Fully restores the\n"
-    "HP of a POKéMON.");
+    "MAX FIGHT MILK.\n"
+    "Fully restores\n"
+    "POKéMON HP.");
 
 static const u8 sHyperPotionDesc[] = _(
-    "Restores the HP of\n"
-    "a POKéMON by\n"
+    "HYPER FIGHT MILK.\n"
+    "Restores HP by\n"
     "200 points.");
 
 static const u8 sSuperPotionDesc[] = _(
-    "Restores the HP of\n"
-    "a POKéMON by\n"
+    "SUPER FIGHT MILK.\n"
+    "Restores HP by\n"
     "50 points.");
 
 static const u8 sFullHealDesc[] = _(
@@ -1019,8 +1025,8 @@ static const u8 sWailmerPailDesc[] = _(
 
 static const u8 sDevonGoodsDesc[] = _(
     "A package that\n"
-    "contains DEVON's\n"
-    "machine parts.");
+    "contains FRANK's\n"
+    "business goods.");
 
 static const u8 sSootSackDesc[] = _(
     "A sack used to\n"
@@ -1043,9 +1049,9 @@ static const u8 sPokeblockCaseDesc[] = _(
     "a BERRY BLENDER.");
 
 static const u8 sLetterDesc[] = _(
-    "A letter to STEVEN\n"
-    "from the PRESIDENT\n"
-    "of the DEVON CORP.");
+    "A note to COUNTRY MAC\n"
+    "from FRANK.\n"
+    "Barely readable.");
 
 static const u8 sEonTicketDesc[] = _(
     "The ticket for a\n"
@@ -1053,19 +1059,19 @@ static const u8 sEonTicketDesc[] = _(
     "southern island.");
 
 static const u8 sRedOrbDesc[] = _(
-    "A red, glowing orb\n"
-    "said to contain an\n"
-    "ancient power.");
+    "Red kitten mittens.\n"
+    "CHARLIE's greatest\n"
+    "invention.");
 
 static const u8 sBlueOrbDesc[] = _(
-    "A blue, glowing orb\n"
-    "said to contain an\n"
-    "ancient power.");
+    "Blue kitten mittens.\n"
+    "CHARLIE's greatest\n"
+    "invention.");
 
 static const u8 sScannerDesc[] = _(
-    "A device found\n"
-    "inside the\n"
-    "ABANDONED SHIP.");
+    "CHARLIE's conspiracy\n"
+    "scanner. Detects\n"
+    "government secrets.");
 
 static const u8 sGoGogglesDesc[] = _(
     "Nifty goggles that\n"
@@ -1073,8 +1079,9 @@ static const u8 sGoGogglesDesc[] = _(
     "desert sandstorms.");
 
 static const u8 sMeteoriteDesc[] = _(
-    "A meteorite found\n"
-    "at METEOR FALLS.");
+    "A space rock.\n"
+    "CHARLIE's proof of\n"
+    "alien conspiracy.");
 
 static const u8 sRoom1KeyDesc[] = _(
     "A key that opens a\n"
@@ -1543,9 +1550,9 @@ static const u8 sSapphireDesc[] = _(
 static const u8 sMagmaEmblemDesc[] = _(
     "A medal-like item in\n"
     "the same shape as\n"
-    "TEAM MAGMA's mark.");
+    "PADDY'S PUB logo.");
 
 static const u8 sOldSeaMapDesc[] = _(
-    "A faded sea chart\n"
-    "that shows the way\n"
-    "to a certain island.");
+    "A faded boat chart.\n"
+    "Shows the way to\n"
+    "DENNIS's boat.");

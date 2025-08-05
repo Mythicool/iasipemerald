@@ -65,23 +65,28 @@ EverGrandeCity_SidneysRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_SidneysRoom_Text_IntroSpeech:
-	.string "Welcome, challenger!\n"
-	.string "I'm SIDNEY of the ELITE FOUR.\p"
-	.string "I like that look you're giving me.\n"
-	.string "I guess you'll give me a good match.\l"
-	.string "That's good! Looking real good!\p"
-	.string "All right! You and me, let's enjoy\n"
-	.string "a battle that can only be staged\l"
-	.string "here in the POKéMON LEAGUE!$"
+	.string "Oh, hey there!\n"
+	.string "I'm CRICKET of the ELITE FOUR.\p"
+	.string "You know, I used to be somebody.\n"
+	.string "Had a whole thing going with the\l"
+	.string "gang, but then… well, things happened.\p"
+	.string "Lost some teeth, got some burns,\n"
+	.string "had my legs broken a few times…\p"
+	.string "But hey! At least I still got my\n"
+	.string "Dark-type POKéMON! They understand\l"
+	.string "what it's like to be unwanted!$"
 
 EverGrandeCity_SidneysRoom_Text_Defeat:
-	.string "Well, how do you like that? I lost!\n"
-	.string "Eh, it was fun, so it doesn't matter.$"
+	.string "Aw, come on! Not again!\n"
+	.string "This is just like when the gang\l"
+	.string "abandoned me at the dog track!$"
 
 EverGrandeCity_SidneysRoom_Text_PostBattleSpeech:
-	.string "Well, listen to what this loser has\n"
-	.string "to say.\p"
-	.string "You've got what it takes to go far.\n"
-	.string "Now, go on to the next room and enjoy\l"
-	.string "your next battle!$"
+	.string "You know what? Good for you.\n"
+	.string "Really. I mean it.\p"
+	.string "Maybe you'll have better luck than\n"
+	.string "me. Maybe you won't end up living\l"
+	.string "in a dog kennel eating cat food.\p"
+	.string "Go on, get out of here before\n"
+	.string "something terrible happens to you too.$"
 

@@ -87,33 +87,41 @@ AquaHideout_B2F_EventScript_Grunt8::
 	end
 
 AquaHideout_B2F_Text_MattIntro:
-	.string "Hehehe…\p"
+	.string "LIAM: Hehehe…\p"
 	.string "Got here already, did you?\n"
 	.string "We underestimated you!\p"
 	.string "But this is it!\p"
 	.string "I'm a cut above the GRUNTS you've seen\n"
 	.string "so far.\p"
+	.string "The McPoyle bloodline has been pure\n"
+	.string "for a thousand years!\p"
 	.string "I'm not stalling for time.\n"
-	.string "I'm going to pulverize you!$"
+	.string "I'm going to pulverize you like\l"
+	.string "warm milk!$"
 
 AquaHideout_B2F_Text_MattDefeat:
-	.string "Hehehe…\n"
-	.string "So, I lost, too…$"
+	.string "LIAM: Hehehe…\n"
+	.string "So, I lost, too…\p"
+	.string "This is not the McPoyle way!\n"
+	.string "You've tainted our pure bloodline!$"
 
 AquaHideout_B2F_Text_OurBossGotThroughHisPreparations:
-	.string "Hehehe!\p"
-	.string "While I was toying with you, our BOSS\n"
-	.string "got through his preparations!$"
+	.string "LIAM: Hehehe!\p"
+	.string "While I was toying with you, MAC\n"
+	.string "got through his preparations!\p"
+	.string "The McPoyle family always serves\n"
+	.string "our leaders with pure devotion!$"
 
 AquaHideout_B2F_Text_MattPostBattle:
-	.string "Hehehe!\p"
-	.string "Our BOSS has already gone on his way to\n"
+	.string "LIAM: Hehehe!\p"
+	.string "MAC has already gone on his way to\n"
 	.string "some cave under the sea!\p"
 	.string "If you're going to give chase, you'd\n"
 	.string "better search the big, wide sea beyond\l"
 	.string "LILYCOVE.\p"
 	.string "But will you find it then?\n"
-	.string "Hehehe!$"
+	.string "The McPoyle tradition of secrecy\l"
+	.string "runs deep! Hehehe!$"
 
 AquaHideout_B2F_Text_Grunt4Intro:
 	.string "Wahahah, I grew weary of waiting!\n"
